@@ -1,0 +1,217 @@
+        body
+        {
+            
+            height: auto;
+            width: auto;
+
+            background-image: url("images/backgroundWIN.jpg");
+             background-size: cover;
+             background-repeat: no-repeat;
+             background-attachment: fixed;
+        }
+
+        header
+        {
+            background-color: none;
+            
+            height: 150px;
+            display: flex;
+            
+                text-align: left;
+                align-items: center;
+        }
+
+
+
+
+
+/*///////////////////////////*/
+        #HeaderAccountDiv
+        {
+            height: 60px;
+            width: 300px;
+            background-color: none;
+
+                position: absolute;
+                 left: 87%;
+                 top: 10%;
+                 transform: translate(-50%, -78%);
+                display: flex;
+            align-items: center;
+            position: fixed;
+        }
+/*///////////////////////////*/
+
+        #StartText p
+        {
+            position: fixed;
+            font-size: 90px;
+            color:aliceblue;
+            font-family: 'Helvetica', sans-serif;
+            
+            margin: 5px auto 0 auto;
+
+    
+        }
+
+        #StartText
+        {
+            position: fixed;
+            height: 100px;
+            width: 250px;
+            text-align: center;
+            align-items: center;
+
+                margin-left: 150px;
+                margin-bottom: 10px;
+        }
+
+        .StartLink
+        {
+            text-decoration: none;
+            color:white;
+        }
+
+        .StartLink:visited
+        {
+            color:aliceblue;
+        }
+
+/*///////////////////////////*/ 
+            /*ICONS*/
+
+        #OnOff-photo
+        {
+            width: 30px;
+            height: 30px; 
+            margin-bottom: 3px;
+             position: relative;
+             left:450%;
+        }
+
+        #search-photo
+        {
+            width: 30px;
+            height: 30px;
+             position: relative;
+             left: 500%;
+        }
+
+        #DogDiv
+        {
+            position: relative;
+            left: 60%;
+            width: 60px;
+            height: 60px;
+        }
+        #user-photo
+        {
+            width: 60px;
+            height: 60px;
+        }
+        #user-text
+        {
+            color: white;
+            margin-left:15px;
+            margin-right:15px;
+        }
+/*///////////////////////////*/
+
+
+
+
+
+/*main*/
+/**/
+.BigSquaresDIV
+{
+    height: 150px;
+    width: 300px;
+}
+.BigSquaresIMG
+{
+    height: 150px;
+    width: 300px;
+}
+.SquaresDIV
+{
+    height: 150px;
+    width: 150px;
+}
+.SquaresIMG
+{
+    height: 150px;
+    width: 150px;
+}
+
+.MassiveSquareDiv
+{
+    height: 300px;
+    width: 300px;
+    margin-left: 150px;
+}
+
+.MassiveSquareIMG
+{
+    height: 300px;
+    width: 300px;
+}
+/**/
+
+
+
+/**/
+#Global
+{
+    margin: 150px auto 100px 150px;
+    
+}
+/**/
+
+
+
+/**/
+#Line1
+{
+    display: flex;
+    height: 150px;
+    width: auto;
+
+        gap: 10px;
+        margin-bottom: 10px;
+}
+
+#Line2
+{
+    display: flex;
+    height: 150px;
+    width: auto;
+
+        gap: 10px;
+        margin-bottom: 10px;
+}
+
+#Line3
+{
+    display: flex;
+    height: 150px;
+    width: auto; 
+
+        gap: 10px;
+}
+#LastSquare
+{
+    margin-left:150px;
+}
+
+/**/
+.BigSquaresDIV:hover, .SquaresDIV:hover
+{
+    transform: scale(1.02);
+    filter: brightness(1.1);
+}
+.MassiveSquareDiv:hover
+{
+    transform: scale(1.02);
+}
+/**/
